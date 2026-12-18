@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-11-11T04:21:28Z",
+  "generated_at": "2026-12-18T08:05:01Z",
   "repo_version": "v1",
-  "resource_count": 24,
-  "language_count": 24,
+  "resource_count": 23,
+  "language_count": 23,
   "resources": {
     "data/ar.json": {
       "size": 5931234,
@@ -110,8 +110,8 @@
       "citation": "wordfreq (MIT); underlying corpora CC BY-SA"
     },
     "data/no.json": {
-      "size": 5221498,
-      "sha256": "44e9d93e98d07139435548183c543e9256851428208805101dde86bbfac92e29",
+      "size": 5221523,
+      "sha256": "02750fac9255ab6a50713cca1b09e643ac861f064a9169e7cce1a6761274c3be",
       "language": "no",
       "type": "frequency",
       "license": "CC BY-SA 3.0",
@@ -171,8 +171,8 @@
       "citation": "wordfreq (MIT); data compiled from OpenSubtitles 2018, Twitter, GlobalVoices, Wikipedia (CC BY-SA)"
     },
     "data/zh-Hans-CN.json": {
-      "size": 4367286,
-      "sha256": "2ffe593309d5200d0cc165c491694fe9404e112a0ae73429f2639fbc36e51f2d",
+      "size": 4367007,
+      "sha256": "70a874eec5c630c708224a1daa84a64cee3e8954b2ee1f4a115f405a1a1e25d9",
       "language": "zh-Hans-CN",
       "type": "frequency",
       "license": "CC BY-SA 3.0",
@@ -180,8 +180,8 @@
       "citation": "wordfreq (MIT); CC-CEDICT, CC BY-SA 4.0"
     },
     "data/zh-Hant-HK.json": {
-      "size": 3128122,
-      "sha256": "9078d7be127e21f6c8b62e8b9b8973e9764ebf99e726a9cd39bfd16b5b952e87",
+      "size": 3079798,
+      "sha256": "b339a36a1c5aa49b5086e3bd6f03d7e0e619766bd7738a64f6594ec74268f984",
       "language": "zh-Hant-HK",
       "type": "frequency",
       "license": "CC BY-SA 3.0",
@@ -189,8 +189,8 @@
       "citation": "OpenCC (Apache-2.0); wordfreq (MIT); data compiled from OpenSubtitles 2018, Twitter, GlobalVoices, Wikipedia (CC BY-SA)"
     },
     "data/zh-Hant-TW.json": {
-      "size": 2937195,
-      "sha256": "0dcb2f4dcf9440445d868fe593cd01b6ac495f231861d60bda68b5bc703c7fdb",
+      "size": 2905179,
+      "sha256": "d05c6b4c242e60c23f3d2373c91504772635902e4af0a49c4ba1cc932b39ee09",
       "language": "zh-Hant-TW",
       "type": "frequency",
       "license": "CC BY-SA 3.0",
@@ -198,22 +198,13 @@
       "citation": "wordfreq (MIT); 台灣教育部開放資料 via g0v/moedict-data; CC-CEDICT, CC BY-SA 4.0"
     },
     "data/zh-Hant.json": {
-      "size": 2642300,
-      "sha256": "01bd6127f59d73737ca5b16afa7d8fe3f8ec502ff365248850fb1c4cf53a805d",
+      "size": 2623588,
+      "sha256": "9bab670e6e112007eb6fbdf5c46398f73b778c3ead55c13df65a56340593e337",
       "language": "zh-Hant",
       "type": "frequency",
       "license": "CC BY-SA 3.0",
       "source": "https://github.com/rspeer/wordfreq; https://www.mdbg.net/chinese/dictionary?page=cedict",
       "citation": "wordfreq (MIT); CC-CEDICT, CC BY-SA 4.0"
-    },
-    "data/zh.json": {
-      "size": 5245408,
-      "sha256": "debe114a930b1a15025c74db21656a84636c04927e7a62d458c09814b571c54e",
-      "language": "zh",
-      "type": "frequency",
-      "license": "CC BY-SA 3.0",
-      "source": "https://spraakbanken.gu.se/eng/kelly",
-      "citation": "Kilgarriff, A., Charalabopoulou, F., Gavrilidou, M., Johannessen, L. B., Khalil, S., Kokkinakis, S., Lew, R., Sharoff, S., Vadlapudi, R., Volodina, E. (2014). Corpus-based vocabulary lists for language learners for nine languages. Language Resources and Evaluation, 48(2), 121-163.; wordfreq (MIT), data CC BY-SA"
     }
   }
 }
