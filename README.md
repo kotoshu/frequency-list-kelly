@@ -21,6 +21,17 @@ This repository contains processed frequency lists from the [Kelly Project](http
 
 **Total**: 52,805 words across 8 languages (7 with CEFR-level annotations)
 
+### Chinese variant lists
+
+The Chinese lists are variant-pure (never script-mixed):
+
+- `zh-Hans-CN`, `zh-Hant`, `zh-Hant-TW`, `zh-Hant-HK` — the variant lists.
+  Cross-script entries were dropped on 2026-12-18 with a char-level
+  OpenCC Hans/Hant classification, and ranks renumbered.
+- The legacy script-mixed `zh.json` is no longer shipped from `data/`; it is
+  kept for history under `legacy/zh.json`.
+- `no.json` is Bokmål (`metadata.variant`).
+
 ## Quick Start
 
 ### Direct Download
@@ -149,7 +160,10 @@ Each JSON file contains:
 frequency-list-kelly/
 ├── data/                    # Processed JSON files
 │   ├── ar.json             # Arabic frequency data
-│   ├── zh.json             # Chinese frequency data
+│   ├── zh-Hans-CN.json     # Simplified Chinese (Mainland)
+│   ├── zh-Hant.json        # Traditional Chinese
+│   ├── zh-Hant-TW.json     # Traditional Chinese (Taiwan)
+│   ├── zh-Hant-HK.json     # Traditional Chinese (Hong Kong)
 │   ├── en.json             # English frequency data
 │   ├── el.json             # Greek frequency data
 │   ├── it.json             # Italian frequency data
