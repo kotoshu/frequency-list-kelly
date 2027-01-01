@@ -18,7 +18,7 @@
   "license": "Research use - see Kelly project terms",
   "processed_date": "2026-02-06T08:10:01Z",
   "kotoshu_version": "1.0.0",
-  "note": "Kelly core keeps its ranks; wordfreq tail appended for SymSpell recall (TODO.sota-impl)"
+  "note": "Kelly core keeps its ranks; wordfreq tail appended for SymSpell recall"
  },
  "tiers": {
   "top_50": {
