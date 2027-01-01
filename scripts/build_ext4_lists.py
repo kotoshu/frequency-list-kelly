@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""S8-E4 frequency lists: ko, vi, zh-Hant-HK (TODO.sota-impl/11).
+"""S8-E4 frequency lists: ko, vi, zh-Hant-HK.
 
 House shape: {"word", "rank"} entries, tiers top_50/200/1000, metadata
 with provenance. Quality law (the ja counter-example): filters reject
@@ -89,7 +89,7 @@ def build_ko():
         metadata("ko", "Korean", "wordfreq ko top-100k (hangul-filtered)",
                  WF_CITATION,
                  "hangul-bearing alphabetic entries only; eojeol-unit caveat "
-                 "recorded in TODO.sota-impl/11 (agglutinative bench note)"),
+                 "recorded in the S8-E4 notes (agglutinative bench note)"),
     )
 
 
@@ -106,8 +106,7 @@ def build_vi():
         wordfreq_list("vi", 120_000, ok),
         metadata("vi", "Vietnamese", "wordfreq vi top-100k (alphabetic-filtered)",
                  WF_CITATION,
-                 "alphabetic entries, single ASCII letters dropped; "
-                 "TODO.sota-impl/11"),
+                 "alphabetic entries, single ASCII letters dropped"),
     )
 
 
@@ -140,8 +139,7 @@ def build_hk():
                  "OpenCC (Apache-2.0); " + WF_CITATION,
                  "derivation disclosed: head = committed zh-Hant list "
                  "t2hk-converted (ranks verbatim, dedup keep-first); tail = "
-                 "wordfreq zh s2hk-converted, head-exclusive; "
-                 "TODO.sota-impl/11"),
+                 "wordfreq zh s2hk-converted, head-exclusive"),
     )
 
 

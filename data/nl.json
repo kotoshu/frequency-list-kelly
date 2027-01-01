@@ -5,7 +5,7 @@
   "source": "wordfreq top-100k (MIT; data compiled from OpenSubtitles 2018, Twitter, GlobalVoices, Wikipedia)",
   "source_url": "https://github.com/rspeer/wordfreq",
   "citation": "wordfreq (MIT); underlying corpora CC BY-SA",
-  "generated_by": "TODO.sota-impl 2 (wave-2 fleet languages)"
+  "generated_by": "wave-2 fleet languages"
  },
  "tiers": {
   "top_50": {

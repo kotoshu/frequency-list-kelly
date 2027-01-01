@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T08:05:01Z",
+  "generated_at": "2027-01-01T01:04:44Z",
   "repo_version": "v1",
   "resource_count": 23,
   "language_count": 23,
   "resources": {
     "data/ar.json": {
-      "size": 5931234,
-      "sha256": "9264bde08692b12db7874f9b7c94f79e9dbdd2f058f290263444b81f5e7a783c",
+      "size": 5931217,
+      "sha256": "899f8ac58f4f46b4836094a14ac0e991f32ebd68bd566d52a765bb0914c45aa1",
       "language": "ar",
       "type": "frequency",
       "license": "CC BY-SA 3.0",
@@ -31,8 +31,8 @@
       "citation": "wordfreq (MIT); underlying corpora CC BY-SA"
     },
     "data/el.json": {
-      "size": 3560475,
-      "sha256": "6b0568e857ec5a25e38c2ec930815196ffdda09fcd7468bf880ad4f5e65d81f1",
+      "size": 3560458,
+      "sha256": "9d2de9a2f3add363c6993d21a91ac8321c3c2754fbb9c89bf85a98f41fd99771",
       "language": "el",
       "type": "frequency",
       "license": "CC BY-SA 3.0",
@@ -74,8 +74,8 @@
       "citation": "wordfreq (MIT); underlying corpora CC BY-SA"
     },
     "data/it.json": {
-      "size": 5330383,
-      "sha256": "39c96f6baaac6c4886eff3380a71500c0858e4b5f24387c4f97890ded1d440de",
+      "size": 5330366,
+      "sha256": "6dbd334642e618fee291b8711296575a7a315e2ba927b78a7d9d78d16f2884da",
       "language": "it",
       "type": "frequency",
       "license": "CC BY-SA 3.0",
@@ -92,8 +92,8 @@
       "citation": "wordfreq (MIT); data compiled from OpenSubtitles 2018, Twitter, GlobalVoices, Wikipedia (CC BY-SA)"
     },
     "data/ko.json": {
-      "size": 1295249,
-      "sha256": "7c81ef084e83e22581d26746598c5e2f0e4d84b3e62026dec3eb052e86c7e0c0",
+      "size": 1295247,
+      "sha256": "41e032b33d16b96edf700e5366ec86ef91693b5f6f3e1faea8a07b3a64c6bf13",
       "language": "ko",
       "type": "frequency",
       "license": "CC BY-SA 3.0",
@@ -101,8 +101,8 @@
       "citation": "wordfreq (MIT); data compiled from OpenSubtitles 2018, Twitter, GlobalVoices, Wikipedia (CC BY-SA)"
     },
     "data/nl.json": {
-      "size": 4915061,
-      "sha256": "fa9e0e141ca84f66c4ce550100cf33cfefe411f821809bc963e2e9de507bd8cf",
+      "size": 4915042,
+      "sha256": "c667a68eb7d0d107e3c049dd8a7a15adb59a73fdd366143b6123afda33ec403f",
       "language": "nl",
       "type": "frequency",
       "license": "CC BY-SA 3.0",
@@ -110,8 +110,8 @@
       "citation": "wordfreq (MIT); underlying corpora CC BY-SA"
     },
     "data/no.json": {
-      "size": 5221523,
-      "sha256": "02750fac9255ab6a50713cca1b09e643ac861f064a9169e7cce1a6761274c3be",
+      "size": 5221506,
+      "sha256": "94851036988b59cc4dbd79b6ce8b4fe8673cccddc64dceb5cad776f44283a8fc",
       "language": "no",
       "type": "frequency",
       "license": "CC BY-SA 3.0",
@@ -119,8 +119,8 @@
       "citation": "Kilgarriff, A., Charalabopoulou, F., Gavrilidou, M., Johannessen, L. B., Khalil, S., Kokkinakis, S., Lew, R., Sharoff, S., Vadlapudi, R., Volodina, E. (2014). Corpus-based vocabulary lists for language learners for nine languages. Language Resources and Evaluation, 48(2), 121-163.; wordfreq (MIT), data CC BY-SA"
     },
     "data/pl.json": {
-      "size": 4945250,
-      "sha256": "3f908928a65846f63f2466dfafb75d5abbd1315f980cb8c27ac014d299cacd17",
+      "size": 4945231,
+      "sha256": "950f2ceca76d9e2d2f28002e8d0ced7376050aa97168d142055a07ed4031075d",
       "language": "pl",
       "type": "frequency",
       "license": "CC BY-SA 3.0",
@@ -153,8 +153,8 @@
       "license": "CC BY-SA 3.0"
     },
     "data/sv.json": {
-      "size": 5515086,
-      "sha256": "0689ead21e2f03b4f42fee15946f4dba35bc882fd5dae86523414acf1829c9c0",
+      "size": 5515069,
+      "sha256": "04eac3138aa8c359b2538ec32abfadfbb134cd3b4c8de45028c90e9ae21f0fa8",
       "language": "sv",
       "type": "frequency",
       "license": "CC BY-SA 3.0",
@@ -162,8 +162,8 @@
       "citation": "Kilgarriff, A., Charalabopoulou, F., Gavrilidou, M., Johannessen, L. B., Khalil, S., Kokkinakis, S., Lew, R., Sharoff, S., Vadlapudi, R., Volodina, E. (2014). Corpus-based vocabulary lists for language learners for nine languages. Language Resources and Evaluation, 48(2), 121-163.; wordfreq (MIT), data CC BY-SA"
     },
     "data/vi.json": {
-      "size": 484975,
-      "sha256": "5c55d94480bae5560811b6d0aefb910235b590a601824155d08c862148a49925",
+      "size": 484956,
+      "sha256": "bac2309c47bb181b5b683058c73e276fc6c3ba39702d335a9043635d596bc2f0",
       "language": "vi",
       "type": "frequency",
       "license": "CC BY-SA 3.0",
@@ -180,8 +180,8 @@
       "citation": "wordfreq (MIT); CC-CEDICT, CC BY-SA 4.0"
     },
     "data/zh-Hant-HK.json": {
-      "size": 3079798,
-      "sha256": "b339a36a1c5aa49b5086e3bd6f03d7e0e619766bd7738a64f6594ec74268f984",
+      "size": 3079779,
+      "sha256": "6ea6bbfe3d964634f90ffaee4f4b7beb1da50f44927b78536cc544f3a8d78c0b",
       "language": "zh-Hant-HK",
       "type": "frequency",
       "license": "CC BY-SA 3.0",

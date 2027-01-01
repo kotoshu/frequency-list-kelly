@@ -6,7 +6,7 @@
   "source_url": "https://github.com/rspeer/wordfreq",
   "citation": "OpenCC (Apache-2.0); wordfreq (MIT); data compiled from OpenSubtitles 2018, Twitter, GlobalVoices, Wikipedia (CC BY-SA)",
   "license": "MIT",
-  "note": "derivation disclosed: head = committed zh-Hant list t2hk-converted (ranks verbatim, dedup keep-first); tail = wordfreq zh s2hk-converted, head-exclusive; TODO.sota-impl/11",
+  "note": "derivation disclosed: head = committed zh-Hant list t2hk-converted (ranks verbatim, dedup keep-first); tail = wordfreq zh s2hk-converted, head-exclusive",
   "full_list_size": 65121,
   "script_filter": "2026-12-18: 995 cross-script entries dropped by char-level OpenCC Hans/Hant classification (65121 -> 64126)"
  },

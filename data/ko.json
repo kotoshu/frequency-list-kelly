@@ -6,7 +6,7 @@
   "source_url": "https://github.com/rspeer/wordfreq",
   "citation": "wordfreq (MIT); data compiled from OpenSubtitles 2018, Twitter, GlobalVoices, Wikipedia (CC BY-SA)",
   "license": "MIT",
-  "note": "hangul-bearing alphabetic entries only; eojeol-unit caveat recorded in TODO.sota-impl/11 (agglutinative bench note)",
+  "note": "hangul-bearing alphabetic entries only; eojeol-unit caveat recorded in the S8-E4 notes (agglutinative bench note)",
   "full_list_size": 26795
  },
  "tiers": {
